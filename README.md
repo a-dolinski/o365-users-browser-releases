@@ -43,19 +43,20 @@ Tryb demo pokazuje przykładową firmę (użytkownicy, grupy, licencje, urządze
   - użytkownicy, działy, grupy (Microsoft 365, Security, dystrybucyjne, dynamiczne),
   - licencje (bezpośrednie i grupowe, błędy, nieużywane licencje z kosztem),
   - jednostki administracyjne i role (z PIM), urządzenia, witryny SharePoint, usunięte konta.
-- **Bezpieczeństwo:** ostatnie logowania i nieaktywne konta, rejestracja MFA, nieudane logowania z podpowiedzią przyczyny, audit log katalogu (kto, co i kiedy zmienił), polityki Conditional Access i to, które obejmują użytkownika, wygasające sekrety i certyfikaty aplikacji.
+- **Bezpieczeństwo:** ostatnie logowania i nieaktywne konta, rejestracja MFA, nieudane logowania z podpowiedzią przyczyny, audit log katalogu (kto, co i kiedy zmienił), polityki Conditional Access i to, które obejmują użytkownika, wygasające sekrety i certyfikaty aplikacji, ryzykowni użytkownicy (Entra ID P2), zgody aplikacji z uprawnieniami wysokiego ryzyka, podejrzane reguły skrzynek.
 - **Tryb zapisu (helpdesk):**
   - reset hasła, blokada i wylogowanie, metody MFA, Temporary Access Pass,
   - nowy użytkownik i kopia istniejącego, edycja atrybutów, grupy, licencje,
   - kreator offboardingu, usuwanie i przywracanie kont,
-  - członkowie i właściciele grup, nowe grupy, przegląd i usuwanie gości.
-- **Exchange Online:** skrzynki, uprawnienia, aliasy, przekierowania, autoodpowiedzi, skrzynki współdzielone, listy dystrybucyjne, śledzenie wiadomości.
+  - członkowie i właściciele grup, nowe grupy, archiwizacja zespołów Teams, przegląd i usuwanie gości,
+  - potwierdzanie ryzyka użytkownika, cofanie zgód aplikacji.
+- **Exchange Online:** skrzynki, uprawnienia, aliasy, przekierowania, autoodpowiedzi, skrzynki współdzielone, listy dystrybucyjne, śledzenie wiadomości, rozmiary skrzynek i archiwum, przegląd reguł skrzynek.
 - **Urządzenia:** hasła LAPS i klucze BitLocker, akcje Intune (Sync, Restart, Retire, Wipe).
 - **Raport tenanta** (HTML + CSV), także automatycznie z Harmonogramu zadań.
 - **Wygląd:** jasny i ciemny motyw.
 - **Dziennik:** każda zmiana trafia do lokalnego `actions.log`, który nigdy nie zawiera haseł ani kodów.
 
-Program używa delegowanych uprawnień Microsoft Graph aplikacji *Microsoft Graph Command Line Tools*. Działa tylko w granicach ról zalogowanego administratora. Moduły wymagające dodatkowych uprawnień (zapis, Exchange, LAPS/BitLocker, Intune, Conditional Access, zarządzanie grupami) są domyślnie wyłączone i włącza się je osobno.
+Program używa delegowanych uprawnień Microsoft Graph aplikacji *Microsoft Graph Command Line Tools*. Działa tylko w granicach ról zalogowanego administratora. Moduły wymagające dodatkowych uprawnień (zapis, Exchange, LAPS/BitLocker, Intune, Conditional Access, ryzykowni użytkownicy, zarządzanie grupami) są domyślnie wyłączone i włącza się je osobno.
 
 ## Aktualizacje
 
